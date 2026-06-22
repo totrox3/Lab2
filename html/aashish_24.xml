@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog SYSTEM "aashish_25.dtd">
+<catalog>
+    <book id="bk101">
+        <author>Jk Rowling</author>
+        <title>Harry Potter and the Philosophers Stone</title>
+        <genre>Fantasy</genre>
+        <price>44.99</price>
+    </book>
+    <book id="bk102">
+        <author>Ralls, Kim</author>
+        <title>Midnight Rain</title>
+        <genre>Fantasy</genre>
+        <price>5.99</price>
+    </book>
+</catalog>
